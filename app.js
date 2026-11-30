@@ -56,6 +56,8 @@ const TRANSLATIONS = {
     "badge.accepted": "게재 확정",
     "publications.lapseDesc":
       "소프트 프롬프팅만으로 텍스트 분류와 질의응답을 함께 다루는 언러닝 프레임워크입니다. 과제별 라벨 세트를 만들어 로짓 간 상대 마진으로 목표 출력을 억제하며, 질의응답에서 Retain 모델과 통계적으로 구분되지 않았습니다.",
+    "publications.sealDesc":
+      "출력만 보면 망각된 것처럼 보여도 내부 표현은 그대로 남을 수 있다는 점에서 출발했습니다. 망각 클래스 표현을 유지 클래스 프로토타입의 가중 혼합 쪽으로 옮긴 뒤, 특징 추출기를 고정하고 분류기만 다시 학습합니다.",
     "badge.grandPrize": "최우수상",
     "badge.encouragement": "장려상",
 
@@ -339,6 +341,8 @@ const TRANSLATIONS = {
     "badge.accepted": "Accepted",
     "publications.lapseDesc":
       "A soft-prompting framework for unlearning that covers both text classification and question answering. It builds task-specific label sets and suppresses the target output through a relative margin between logits; on QA it is statistically indistinguishable from the Retain model.",
+    "publications.sealDesc":
+      "Zero forget accuracy can be misleading, since the internal representation may be left unchanged. SEAL steers forget-class representations toward probability-weighted mixtures of retain-class prototypes, then freezes the feature extractor and retrains only the classifier.",
     "badge.grandPrize": "Grand Prize",
     "badge.encouragement": "Encouragement Award",
 
