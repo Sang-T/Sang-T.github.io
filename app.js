@@ -53,12 +53,15 @@ const TRANSLATIONS = {
     "badge.granted": "등록",
     "badge.filed": "출원",
     "badge.pct": "국제 출원",
+    "badge.accepted": "게재 확정",
+    "publications.lapseDesc":
+      "소프트 프롬프팅만으로 텍스트 분류와 질의응답을 함께 다루는 언러닝 프레임워크입니다. 과제별 라벨 세트를 만들어 로짓 간 상대 마진으로 목표 출력을 억제하며, 질의응답에서 Retain 모델과 통계적으로 구분되지 않았습니다.",
     "badge.grandPrize": "최우수상",
     "badge.encouragement": "장려상",
 
     "publications.title": "논문",
     "publications.note":
-      "최신순 · 굵은 이름이 본인입니다. 제목을 누르면 원문으로 이동합니다.",
+      "최신순 · 굵은 이름이 본인입니다. ↗ 표시가 있는 제목은 원문으로 이동합니다.",
 
     "publications.p1Title":
       "비가시성 워터마킹과 선택적 클래스 언러닝을 통합한 이미지 생성 프레임워크",
@@ -106,74 +109,82 @@ const TRANSLATIONS = {
       "AI-Hub 감성대화 말뭉치 40,879건을 분석해, 청소년이 겪는 주요 문제와 감정 분포가 어떻게 이어지는지 살펴봤습니다. 학교·가족 관련 단어가 두드러졌습니다.",
 
     "patents.title": "특허",
-    "patents.note": "등록 2건 · 출원 6건",
+    "patents.note": "등록 2건 · 출원 7건",
 
-    "patents.t1Title":
-      "출력 기반 디노이징 앵커링 대조 학습을 이용한 확산 모델에서의 강건한 개념 소거 방법 및 그 장치",
+    "patents.t1Title": "라벨 세트 기반 언어 모델의 언러닝 장치 및 방법",
     "patents.t1Authors":
-      '이미영, 노승민, 박성우, <span class="me">김상민</span>, 이병천',
-    "patents.t1Meta": "출원 10-2026-0176035 · 중앙대학교 산학협력단",
+      '노승민, 이미영, 이병천, <span class="me">김상민</span>, 박성우',
+    "patents.t1Meta": "출원 10-2026-0201851 · 중앙대학교 산학협력단",
     "patents.t1Desc":
-      "사전 학습된 확산 모델에서 안전하지 않은 개념을 제거하되, 보존 대상 프롬프트의 생성 품질은 그대로 유지하도록 편집 대상 U-Net을 학습합니다.",
+      "망각 대상과 유지 대상 데이터에 서로 다른 학습 목표를 주어 소프트 프롬프트를 학습하고, 망각 대상에서는 목표 출력 대신 경쟁 출력이 먼저 선택되도록 유도합니다.",
 
     "patents.t2Title":
-      "표현 소거 및 유용성 복원의 디커플링을 이용한 머신 언러닝 방법 및 그 장치",
+      "출력 기반 디노이징 앵커링 대조 학습을 이용한 확산 모델에서의 강건한 개념 소거 방법 및 그 장치",
     "patents.t2Authors":
-      '이미영, 노승민, 박성우, <span class="me">김상민</span>, 이병천, 박형준',
-    "patents.t2Meta": "출원 10-2026-0176036 · 중앙대학교 산학협력단",
+      '이미영, 노승민, 박성우, <span class="me">김상민</span>, 이병천',
+    "patents.t2Meta": "출원 10-2026-0176035 · 중앙대학교 산학협력단",
     "patents.t2Desc":
-      "망각 대상 데이터의 특징 표현을 보존 클래스 프로토타입의 가중 결합 쪽으로 이동시켜, 표현 수준에서 정보를 지우고 유용성 복원은 분리해 수행합니다.",
+      "사전 학습된 확산 모델에서 안전하지 않은 개념을 제거하되, 보존 대상 프롬프트의 생성 품질은 그대로 유지하도록 편집 대상 U-Net을 학습합니다.",
 
     "patents.t3Title":
-      "통화 중 실시간으로 보이스피싱의 맥락을 인식하는 장치 및 동작 방법",
+      "표현 소거 및 유용성 복원의 디커플링을 이용한 머신 언러닝 방법 및 그 장치",
     "patents.t3Authors":
-      '노병준, <span class="me">김상민</span>, 이병천, 정운영',
-    "patents.t3Meta": "등록특허 제10-2984271호 · 순천향대학교 산학협력단",
-    "patents.t3Sub":
-      "출원 2024.04.11 (10-2024-0048439) · 공고 2026.06.30 · 청구항 9항",
+      '이미영, 노승민, 박성우, <span class="me">김상민</span>, 이병천, 박형준',
+    "patents.t3Meta": "출원 10-2026-0176036 · 중앙대학교 산학협력단",
     "patents.t3Desc":
-      "통화 음성을 텍스트로 바꾸는 경로와 음성 특징을 뽑는 경로를 병렬로 두고, 두 정보를 함께 사용해 보이스피싱 위험도를 산출합니다.",
+      "망각 대상 데이터의 특징 표현을 보존 클래스 프로토타입의 가중 결합 쪽으로 이동시켜, 표현 수준에서 정보를 지우고 유용성 복원은 분리해 수행합니다.",
 
     "patents.t4Title":
-      "딥 러닝 기반 자연어 처리 모델을 활용한, 온라인 그루밍 범죄 탐지 방법 및 그 장치",
+      "통화 중 실시간으로 보이스피싱의 맥락을 인식하는 장치 및 동작 방법",
     "patents.t4Authors":
-      '<span class="me">김상민</span>, 이병천, 문지훈, 노승민, 무아잠 마쿠수드',
-    "patents.t4Meta": "등록특허 제10-2934580호 · 중앙대학교 산학협력단",
+      '노병준, <span class="me">김상민</span>, 이병천, 정운영',
+    "patents.t4Meta": "등록특허 제10-2984271호 · 순천향대학교 산학협력단",
     "patents.t4Sub":
-      "출원 2024.11.14 (10-2024-0161744) · 공고 2026.03.05 · 청구항 12항",
+      "출원 2024.04.11 (10-2024-0048439) · 공고 2026.06.30 · 청구항 9항",
     "patents.t4Desc":
-      "SNS 대화 데이터를 전처리해 텍스트 분류 모델을 학습하고, 그 출력을 기초로 온라인 그루밍 범죄를 탐지합니다.",
+      "통화 음성을 텍스트로 바꾸는 경로와 음성 특징을 뽑는 경로를 병렬로 두고, 두 정보를 함께 사용해 보이스피싱 위험도를 산출합니다.",
 
     "patents.t5Title":
-      "판별기 기반 조건부 생성적 적대 신경망에서의 선택적 데이터 망각 방법 및 그 장치",
+      "딥 러닝 기반 자연어 처리 모델을 활용한, 온라인 그루밍 범죄 탐지 방법 및 그 장치",
     "patents.t5Authors":
-      '노승민, <span class="me">김상민</span>, 이미영, 이병천',
-    "patents.t5Meta": "출원 10-2025-0133282 · 중앙대학교 산학협력단",
+      '<span class="me">김상민</span>, 이병천, 문지훈, 노승민, 무아잠 마쿠수드',
+    "patents.t5Meta": "등록특허 제10-2934580호 · 중앙대학교 산학협력단",
+    "patents.t5Sub":
+      "출원 2024.11.14 (10-2024-0161744) · 공고 2026.03.05 · 청구항 12항",
     "patents.t5Desc":
-      "판별기 학습 과정에서 망각 대상 클래스의 판별 능력을 약화시키고, 그 피드백으로 생성기가 해당 클래스를 만들지 않도록 유도합니다.",
+      "SNS 대화 데이터를 전처리해 텍스트 분류 모델을 학습하고, 그 출력을 기초로 온라인 그루밍 범죄를 탐지합니다.",
 
     "patents.t6Title":
-      "선택적 지식 증류를 이용한 소프트 의사결정 트리 기반 머신 언러닝 방법",
+      "판별기 기반 조건부 생성적 적대 신경망에서의 선택적 데이터 망각 방법 및 그 장치",
     "patents.t6Authors":
-      '이미영, 노승민, 이병천, <span class="me">김상민</span>, 박성우',
-    "patents.t6Meta": "출원 10-2025-0109528 · 중앙대학교 산학협력단",
+      '노승민, <span class="me">김상민</span>, 이미영, 이병천',
+    "patents.t6Meta": "출원 10-2025-0133282 · 중앙대학교 산학협력단",
     "patents.t6Desc":
-      "지식 증류로 만든 소프트 의사결정 트리에 언러닝을 적용해, 재학습 없이 클래스별 망각을 수행하면서 비대상 클래스의 정확도를 유지합니다.",
+      "판별기 학습 과정에서 망각 대상 클래스의 판별 능력을 약화시키고, 그 피드백으로 생성기가 해당 클래스를 만들지 않도록 유도합니다.",
 
     "patents.t7Title":
-      "통화 중 실시간으로 보이스피싱의 맥락을 인식하는 장치 및 동작 방법",
+      "선택적 지식 증류를 이용한 소프트 의사결정 트리 기반 머신 언러닝 방법",
     "patents.t7Authors":
-      '노병준, <span class="me">김상민</span>, 이병천, 정운영',
-    "patents.t7Meta": "<strong>PCT 국제 출원</strong> (PCT/KR2025-004854) · 순천향대학교",
+      '이미영, 노승민, 이병천, <span class="me">김상민</span>, 박성우',
+    "patents.t7Meta": "출원 10-2025-0109528 · 중앙대학교 산학협력단",
     "patents.t7Desc":
-      "통화 음성의 텍스트와 음향 특징을 함께 사용해 보이스피싱 위험도를 산출하는 발명의 국제 출원입니다.",
+      "지식 증류로 만든 소프트 의사결정 트리에 언러닝을 적용해, 재학습 없이 클래스별 망각을 수행하면서 비대상 클래스의 정확도를 유지합니다.",
 
     "patents.t8Title":
-      "다변수 산업 사물 단말 관련 시계열 데이터에서 딥 러닝 모델을 기초로 한 이상 탐지 방법 및 그 장치",
+      "통화 중 실시간으로 보이스피싱의 맥락을 인식하는 장치 및 동작 방법",
     "patents.t8Authors":
-      '<span class="me">김상민</span>, 이병천, 문지훈, 노승민, 무아잠 마쿠수드',
-    "patents.t8Meta": "출원 10-2024-0161756 · 중앙대학교 산학협력단",
+      '노병준, <span class="me">김상민</span>, 이병천, 정운영',
+    "patents.t8Meta":
+      "<strong>PCT 국제 출원</strong> (PCT/KR2025-004854) · 순천향대학교",
     "patents.t8Desc":
+      "통화 음성의 텍스트와 음향 특징을 함께 사용해 보이스피싱 위험도를 산출하는 발명의 국제 출원입니다.",
+
+    "patents.t9Title":
+      "다변수 산업 사물 단말 관련 시계열 데이터에서 딥 러닝 모델을 기초로 한 이상 탐지 방법 및 그 장치",
+    "patents.t9Authors":
+      '<span class="me">김상민</span>, 이병천, 문지훈, 노승민, 무아잠 마쿠수드',
+    "patents.t9Meta": "출원 10-2024-0161756 · 중앙대학교 산학협력단",
+    "patents.t9Desc":
       "CNN과 양방향 LSTM을 결합한 하이브리드 오토인코더로 산업 사물인터넷 단말의 다변량 시계열에서 이상을 탐지합니다.",
 
     "projects.title": "프로젝트",
@@ -325,12 +336,15 @@ const TRANSLATIONS = {
     "badge.granted": "Granted",
     "badge.filed": "Filed",
     "badge.pct": "International",
+    "badge.accepted": "Accepted",
+    "publications.lapseDesc":
+      "A soft-prompting framework for unlearning that covers both text classification and question answering. It builds task-specific label sets and suppresses the target output through a relative margin between logits; on QA it is statistically indistinguishable from the Retain model.",
     "badge.grandPrize": "Grand Prize",
     "badge.encouragement": "Encouragement Award",
 
     "publications.title": "Publications",
     "publications.note":
-      "Reverse chronological · my name in bold. Titles link to the full text.",
+      "Reverse chronological · my name in bold. Titles marked ↗ link to the full text.",
 
     "publications.p1Title":
       "An Image Generation Framework Integrating Invisible Watermarking and Selective Class Unlearning",
@@ -383,81 +397,90 @@ const TRANSLATIONS = {
       "Analyzes 40,879 utterances from the AI-Hub emotional dialogue corpus to trace how the problems adolescents face relate to their emotions. School and family words dominated.",
 
     "patents.title": "Patents",
-    "patents.note": "2 granted · 6 filed",
+    "patents.note": "2 granted · 7 filed",
 
     "patents.t1Title":
-      "Robust Concept Elimination in a Diffusion Model Using Output-Based Denoising, Anchoring, and Contrastive Learning",
+      "Apparatus and Method for Label-Set-Based Unlearning of Language Models",
     "patents.t1Authors":
-      'Lee, M., Rho, S., Park, S., <span class="me">Kim, S.</span>, &amp; Lee, B.',
+      'Rho, S., Lee, M., Lee, B., <span class="me">Kim, S.</span>, &amp; Park, S.',
     "patents.t1Meta":
-      "Application 10-2026-0176035 · Chung-Ang University IACF",
+      "Application 10-2026-0201851 · Chung-Ang University IACF",
     "patents.t1Desc":
-      "Trains an editing U-Net to strip unsafe concepts from a pretrained diffusion model while leaving generation quality for the prompts to be preserved untouched.",
+      "Trains a soft prompt with opposite objectives on the forget and retain sets, so that for forget-set inputs a competing output is ranked above the target output.",
 
     "patents.t2Title":
-      "Machine Unlearning Using Decoupling of Representation Erasure and Utility Restoration",
+      "Robust Concept Elimination in a Diffusion Model Using Output-Based Denoising, Anchoring, and Contrastive Learning",
     "patents.t2Authors":
-      'Lee, M., Rho, S., Park, S., <span class="me">Kim, S.</span>, Lee, B., &amp; Park, H.',
+      'Lee, M., Rho, S., Park, S., <span class="me">Kim, S.</span>, &amp; Lee, B.',
     "patents.t2Meta":
-      "Application 10-2026-0176036 · Chung-Ang University IACF",
+      "Application 10-2026-0176035 · Chung-Ang University IACF",
     "patents.t2Desc":
-      "Steers the feature representation of forget-set data toward a weighted blend of retained-class prototypes, erasing information at the representation level and restoring utility as a separate step.",
+      "Trains an editing U-Net to strip unsafe concepts from a pretrained diffusion model while leaving generation quality for the prompts to be preserved untouched.",
 
     "patents.t3Title":
-      "Apparatus and Method for Real-Time Recognition of Voice Phishing Context During a Call",
+      "Machine Unlearning Using Decoupling of Representation Erasure and Utility Restoration",
     "patents.t3Authors":
-      'Noh, B., <span class="me">Kim, S.</span>, Lee, B., &amp; Jeong, W.',
+      'Lee, M., Rho, S., Park, S., <span class="me">Kim, S.</span>, Lee, B., &amp; Park, H.',
     "patents.t3Meta":
-      "Korean Patent No. 10-2984271 · Soonchunhyang University IACF",
-    "patents.t3Sub":
-      "Filed 2024.04.11 (10-2024-0048439) · Published 2026.06.30 · 9 claims",
+      "Application 10-2026-0176036 · Chung-Ang University IACF",
     "patents.t3Desc":
-      "Runs transcription and acoustic feature extraction over call audio in parallel, then scores voice phishing risk from both signals together.",
+      "Steers the feature representation of forget-set data toward a weighted blend of retained-class prototypes, erasing information at the representation level and restoring utility as a separate step.",
 
     "patents.t4Title":
-      "Method and Apparatus for Detecting Online Grooming Crimes Using Deep Learning-Based Natural Language Processing Models",
+      "Apparatus and Method for Real-Time Recognition of Voice Phishing Context During a Call",
     "patents.t4Authors":
-      '<span class="me">Kim, S.</span>, Lee, B., Moon, J., Rho, S., &amp; Maqsood, M.',
+      'Noh, B., <span class="me">Kim, S.</span>, Lee, B., &amp; Jeong, W.',
     "patents.t4Meta":
-      "Korean Patent No. 10-2934580 · Chung-Ang University IACF",
+      "Korean Patent No. 10-2984271 · Soonchunhyang University IACF",
     "patents.t4Sub":
-      "Filed 2024.11.14 (10-2024-0161744) · Published 2026.03.05 · 12 claims",
+      "Filed 2024.04.11 (10-2024-0048439) · Published 2026.06.30 · 9 claims",
     "patents.t4Desc":
-      "Preprocesses SNS conversation data, trains a text classification model on it, and flags online grooming from the model output.",
+      "Runs transcription and acoustic feature extraction over call audio in parallel, then scores voice phishing risk from both signals together.",
 
     "patents.t5Title":
-      "Method and Apparatus for Selective Data Forgetting in Discriminator-Based Conditional Generative Adversarial Networks",
+      "Method and Apparatus for Detecting Online Grooming Crimes Using Deep Learning-Based Natural Language Processing Models",
     "patents.t5Authors":
-      'Rho, S., <span class="me">Kim, S.</span>, Lee, M., &amp; Lee, B.',
+      '<span class="me">Kim, S.</span>, Lee, B., Moon, J., Rho, S., &amp; Maqsood, M.',
     "patents.t5Meta":
-      "Application 10-2025-0133282 · Chung-Ang University IACF",
+      "Korean Patent No. 10-2934580 · Chung-Ang University IACF",
+    "patents.t5Sub":
+      "Filed 2024.11.14 (10-2024-0161744) · Published 2026.03.05 · 12 claims",
     "patents.t5Desc":
-      "Weakens the discriminator's ability to recognize the target class during training, then uses that feedback to stop the generator from producing it.",
+      "Preprocesses SNS conversation data, trains a text classification model on it, and flags online grooming from the model output.",
 
     "patents.t6Title":
-      "Machine Unlearning Method Based on a Soft Decision Tree Using Selective Knowledge Distillation",
+      "Method and Apparatus for Selective Data Forgetting in Discriminator-Based Conditional Generative Adversarial Networks",
     "patents.t6Authors":
-      'Lee, M., Rho, S., Lee, B., <span class="me">Kim, S.</span>, &amp; Park, S.',
+      'Rho, S., <span class="me">Kim, S.</span>, Lee, M., &amp; Lee, B.',
     "patents.t6Meta":
-      "Application 10-2025-0109528 · Chung-Ang University IACF",
+      "Application 10-2025-0133282 · Chung-Ang University IACF",
     "patents.t6Desc":
-      "Applies unlearning to a soft decision tree built by knowledge distillation, forgetting a class without retraining while keeping accuracy on the remaining classes.",
+      "Weakens the discriminator's ability to recognize the target class during training, then uses that feedback to stop the generator from producing it.",
 
     "patents.t7Title":
-      "Apparatus and Method for Real-Time Recognition of Voice Phishing Context During a Call",
+      "Machine Unlearning Method Based on a Soft Decision Tree Using Selective Knowledge Distillation",
     "patents.t7Authors":
-      'Noh, B., <span class="me">Kim, S.</span>, Lee, B., &amp; Jeong, W.',
+      'Lee, M., Rho, S., Lee, B., <span class="me">Kim, S.</span>, &amp; Park, S.',
     "patents.t7Meta":
-      "<strong>PCT international application</strong> (PCT/KR2025-004854) · Soonchunhyang University",
+      "Application 10-2025-0109528 · Chung-Ang University IACF",
     "patents.t7Desc":
-      "The international filing of the invention that scores voice phishing risk from both the transcript and the acoustic features of a call.",
+      "Applies unlearning to a soft decision tree built by knowledge distillation, forgetting a class without retraining while keeping accuracy on the remaining classes.",
 
     "patents.t8Title":
-      "Method and Apparatus for Anomaly Detection Based on Deep Learning Models in Time Series Data Related to Multivariate Industrial Things Terminals",
+      "Apparatus and Method for Real-Time Recognition of Voice Phishing Context During a Call",
     "patents.t8Authors":
-      '<span class="me">Kim, S.</span>, Lee, B., Moon, J., Rho, S., &amp; Maqsood, M.',
-    "patents.t8Meta": "Application 10-2024-0161756 · Chung-Ang University IACF",
+      'Noh, B., <span class="me">Kim, S.</span>, Lee, B., &amp; Jeong, W.',
+    "patents.t8Meta":
+      "<strong>PCT international application</strong> (PCT/KR2025-004854) · Soonchunhyang University",
     "patents.t8Desc":
+      "The international filing of the invention that scores voice phishing risk from both the transcript and the acoustic features of a call.",
+
+    "patents.t9Title":
+      "Method and Apparatus for Anomaly Detection Based on Deep Learning Models in Time Series Data Related to Multivariate Industrial Things Terminals",
+    "patents.t9Authors":
+      '<span class="me">Kim, S.</span>, Lee, B., Moon, J., Rho, S., &amp; Maqsood, M.',
+    "patents.t9Meta": "Application 10-2024-0161756 · Chung-Ang University IACF",
+    "patents.t9Desc":
       "Detects anomalies in multivariate time series from industrial IoT terminals using a hybrid autoencoder that combines a CNN with a bidirectional LSTM.",
 
     "projects.title": "Projects",
